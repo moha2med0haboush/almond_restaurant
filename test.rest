@@ -1,0 +1,67 @@
+
+POST http://127.0.0.1:8000/createmeal/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcwNDg2ODI1LCJpYXQiOjE3Njc4OTQ4MjUsImp0aSI6IjQ0NWE1ZGVmMzk1MzQ1NDdhZTg4MDg3NDA5M2FmMWViIiwidXNlcl9pZCI6IjIifQ.twJANh5gjSDnGRTtUIo9HOoPxn7nWwLp5lVp1Og0n28
+
+{
+  "name": "Drink 1",
+  "englishName": "Drink 1",
+  "price": 10,
+  "category": 2,
+  "image_url": "https://example.com/pizza1.jpg"
+}
+
+###
+POST http://127.0.0.1:8000/createcategory/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcwNDg2ODI1LCJpYXQiOjE3Njc4OTQ4MjUsImp0aSI6IjQ0NWE1ZGVmMzk1MzQ1NDdhZTg4MDg3NDA5M2FmMWViIiwidXNlcl9pZCI6IjIifQ.twJANh5gjSDnGRTtUIo9HOoPxn7nWwLp5lVp1Og0n28
+
+{
+  "name": "Drinks"
+}
+####
+POST http://127.0.0.1:8000/orders/createorder/
+Content-Type: application/json
+
+{
+  "name": "Ahmed Hassan",
+  "phone": "0591234567",
+  "location": "Paris - Rue de Rivoli, Building 12, Floor 3",
+  "note":"hello this is a note",
+  "items": [
+    {
+      "meal_id": 1,
+      "quantity": 3
+    },
+    {
+      "meal_id":2,
+      "quantity":2
+    }
+  ]
+}
+###
+GET http://127.0.0.1:8000/orders/orders/
+Content-Type: application/json
+
+{
+
+}
+
+####
+POST http://127.0.0.1:8000/login/
+Content-Type: application/json
+
+{
+  "username":"admin",
+  "password":"admin"
+}
+
+####
+
+PATCH  http://127.0.0.1:8000/orders/details//
+Content-Type: application/json
+
+{
+ "state":"not_finished"
+}
+
